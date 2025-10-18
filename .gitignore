@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Output files (images, videos, CSVs)
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+*.mov
+detection_output*
+tf_output*
+seg_output*
+screen_output*
+annotated*
+boxes*.csv
+yolo_dataset/
+outputs/
+
+# Model files (uncomment if models are too large to push)
+# *.pt
+# *.pth
+# *.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
